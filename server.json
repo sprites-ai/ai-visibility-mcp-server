@@ -3,7 +3,7 @@
   "name": "ai.sprites/ai-visibility",
   "title": "AI Visibility (AEO / GEO) by Sprites",
   "description": "AEO / GEO for AI agents: who ChatGPT and Perplexity cite, and answer pages that change it.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/ai-visibility",
   "repository": {
     "url": "https://github.com/sprites-ai/ai-visibility-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/ai-visibility-mcp-server/releases/download/v1.1.0/ai-visibility-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "fb32846b53d7853f3acd5d01aee042d700834d72a9995e3d64c16facf717aee4",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
